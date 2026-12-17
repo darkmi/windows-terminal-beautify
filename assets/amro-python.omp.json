@@ -1,0 +1,77 @@
+{
+  "$schema": "https://raw.githubusercontent.com/JanDeDobbeleer/oh-my-posh/main/themes/schema.json",
+  "version": 2,
+  "final_space": true,
+  "blocks": [
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "segments": [
+        {
+          "type": "user",
+          "style": "plain",
+          "foreground": "#ee9b00",
+          "template": " {{ .Name }} "
+        },
+        {
+          "type": "path",
+          "style": "plain",
+          "foreground": "#21c7c7",
+          "properties": {
+            "style": "full",
+            "home_icon": "~"
+          },
+          "template": " \ue5ff {{ .Path }} "
+        },
+        {
+          "type": "git",
+          "style": "plain",
+          "foreground": "#ff69b4",
+          "template": "{{ if .HEAD }} on \ue0a0 {{ .HEAD }}{{ if .BranchStatus }} {{ .BranchStatus }}{{ end }}{{ end }} "
+        }
+      ]
+    },
+    {
+      "type": "prompt",
+      "alignment": "left",
+      "newline": true,
+      "segments": [
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#21c7c7",
+          "template": "\u256d\u2500"
+        },
+        {
+          "type": "python",
+          "style": "plain",
+          "foreground": "#16d46b",
+          "template": " \ue235 {{ if .Error }}{{ .Error }}{{ else }}{{ if .Venv }}{{ .Venv }} {{ end }}{{ .Full }}{{ end }} ",
+          "properties": {
+            "fetch_virtual_env": true,
+            "display_default": true,
+            "fetch_version": true,
+            "home_enabled": true,
+            "display_mode": "always"
+          }
+        },
+        {
+          "type": "text",
+          "style": "plain",
+          "foreground": "#21c7c7",
+          "template": "\u2570\u2500"
+        },
+        {
+          "type": "status",
+          "style": "plain",
+          "foreground": "#e0f8ff",
+          "foreground_templates": ["{{ if gt .Code 0 }}#ef5350{{ end }}"],
+          "properties": {
+            "always_enabled": true
+          },
+          "template": "\ue285\ueab6 "
+        }
+      ]
+    }
+  ]
+}
