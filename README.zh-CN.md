@@ -2,7 +2,9 @@
 
 中文 | [English](./README.md)
 
-一套端到端、可重复执行的工具，把 Windows 默认控制台变成现代且信息丰富的提示符：**PowerShell 7 + Windows Terminal + Oh My Posh + Nerd Font**。项目提供用于检测、安装和配置的 PowerShell 脚本、交互式字体画廊、开箱即用的主题（含 conda/Python 版本提示符），以及一个验证脚本。
+**这是一个供 AI 智能体（WorkBuddy）使用的 Skill，不是需要你逐条敲命令的工具包。** 智能体读取 `SKILL.md`（触发描述 + 工作流决策树），根据你的自然语言指令调用内置 PowerShell 脚本、打开画廊并验证结果。
+
+底层是一套端到端、可重复执行的方案，把 Windows 默认控制台变成现代且信息丰富的提示符：**PowerShell 7 + Windows Terminal + Oh My Posh + Nerd Font**。项目提供用于检测、安装和配置的 PowerShell 脚本、交互式字体画廊、开箱即用的主题（含 conda/Python 版本提示符），以及一个验证脚本。
 
 > 仅适用于 Windows。所有自动化逻辑均为 PowerShell（`*.ps1`），请在 PowerShell 7（`pwsh`）中运行；不会转换为 Bash。
 
@@ -13,6 +15,7 @@
 - [功能特性](#功能特性)
 - [环境要求](#环境要求)
 - [安装](#安装)
+- [在智能体中使用](#在智能体中使用)
 - [快速开始](#快速开始)
 - [字体画廊](#字体画廊)
 - [主题](#主题)
@@ -54,9 +57,23 @@ git clone git@github.com:darkmi/windows-terminal-beautify.git `
 
 也可把仓库内容放到任意目录并从该目录运行脚本。无需构建步骤。
 
+## 在智能体中使用
+
+安装完成后，直接在 WorkBuddy 对话里用自然语言描述需求即可。智能体会加载 `SKILL.md`，按决策树选择工作流，调用 `scripts/*.ps1` 并回报改动结果。
+
+指令示例：
+
+- 「美化终端」→ 完整初始化流程
+- 「字体画廊」→ 打开 `assets/font-gallery.html`
+- 「切换主题 / 配置 oh-my-posh」→ 主题操作
+- 「背景画廊 / 切换壁纸目录」→ 打开 `assets/background-gallery.html`
+- 「终端图标乱码」→ 故障排查流程
+
+画廊中「复制指令」按钮生成的是给智能体的提示词（形如 `@skill:windows-terminal-beautify ...`），不是 shell 命令；粘贴到对话中，智能体会自动执行并验证。脚本也可手动运行，见[快速开始](#快速开始)。
+
 ## 快速开始
 
-在 skill 目录按顺序执行，每个安装步骤后重新检测一次。
+如需手动执行，在 skill 目录按顺序运行，每个安装步骤后重新检测一次。
 
 **1. 检测当前状态（只读）：**
 
