@@ -43,6 +43,7 @@ $ErrorActionPreference = 'Stop'
 function Write-Step { param([string]$Msg) Write-Host ("[*] " + $Msg) -ForegroundColor Cyan }
 function Write-Ok    { param([string]$Msg) Write-Host ("[OK] " + $Msg) -ForegroundColor Green }
 function Write-Warn2 { param([string]$Msg) Write-Host ("[!!] " + $Msg) -ForegroundColor Yellow }
+function Test-CommandSafe { param([string]$Name) return [bool](Get-Command $Name -ErrorAction SilentlyContinue) }
 
 if ($ListThemes) {
     if (Test-CommandSafe 'oh-my-posh') {
@@ -51,17 +52,24 @@ if ($ListThemes) {
             $themesPath = Join-Path (Split-Path (Get-Command oh-my-posh).Source) 'themes'
         }
         if ($themesPath -and (Test-Path $themesPath)) {
-            Get-ChildItem $themesPath -Filter '*.omp.json' | ForEach-Object { $_.BaseName -replace '\.omp$','' } | Sort-Object
+            $local = @(Get-ChildItem $themesPath -Filter '*.omp.json' | ForEach-Object { $_.BaseName -replace '\.omp$','' } | Sort-Object)
+            if ($local.Count -gt 0) {
+                $local
+                Write-Host ("(local themes: {0}; full online list: https://ohmyposh.dev/docs/themes)" -f $local.Count) -ForegroundColor DarkGray
+            } else {
+                Write-Warn2 "No theme files on disk (MSIX installs bundle themes in the binary)."
+                Write-Host "Browse all 125 themes with previews: https://ohmyposh.dev/docs/themes" -ForegroundColor DarkGray
+                Write-Host "Or open the local theme-gallery.html for a searchable list." -ForegroundColor DarkGray
+            }
         } else {
             Write-Warn2 "Themes path not found. Browse themes online: https://ohmyposh.dev/docs/themes"
+            Write-Host "Or open the local theme-gallery.html for a searchable list." -ForegroundColor DarkGray
         }
     } else {
         Write-Warn2 "oh-my-posh not found in PATH. Run install.ps1 first."
     }
     return
 }
-
-function Test-CommandSafe { param([string]$Name) return [bool](Get-Command $Name -ErrorAction SilentlyContinue) }
 
 # Resolve the profile for the current host (pwsh 7 -> ...\PowerShell\7\...).
 $profilePath = $PROFILE
@@ -77,11 +85,15 @@ if (-not (Test-CommandSafe 'oh-my-posh')) {
 }
 
 # Build the init line.
+# Built-in themes are referenced by name only. Do NOT build a path from
+# $env:POSH_THEMES_PATH: winget/MSIX installs of Oh My Posh often leave that
+# variable unset, which yields --config "/amro.omp.json" -> POSH_CONFIG empty
+# and a silent fallback to the default prompt (theme appears "not applied").
 if ($ConfigPath) {
     if (-not (Test-Path $ConfigPath)) { throw "ConfigPath not found: $ConfigPath" }
     $themeArg = ("'" + $ConfigPath.Replace("'", "''") + "'")
 } else {
-    $themeArg = ('"$env:POSH_THEMES_PATH/' + $Theme + '.omp.json"')
+    $themeArg = $Theme
 }
 $initLine = 'oh-my-posh init pwsh --config ' + $themeArg + ' | Invoke-Expression'
 

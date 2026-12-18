@@ -51,7 +51,7 @@
     "desc": "Idealized handwriting; legibility maximized while retaining hand-written character",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnnotationM.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnnotationMono.zip",
     "recommended": false
   },
   {
@@ -62,7 +62,7 @@
     "desc": "Inspired by Anonymous 9 on Macintosh, since 2009, distinct `O`, `0`, `I`, `l`, `1`",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/AnonymousPro/AnonymiceProNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnonymicePro.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AnonymousPro.zip",
     "recommended": false
   },
   {
@@ -84,7 +84,7 @@
     "desc": "A monospaced font designed to improve legibility and readability for individuals with low vision",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AtkynsonMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AtkinsonHyperlegibleMono.zip",
     "recommended": false
   },
   {
@@ -95,7 +95,7 @@
     "desc": "Sans serif, designed by Stephen G. Hartke which also created Verily Serif",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AurulentSansM.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/AurulentSansMono.zip",
     "recommended": false
   },
   {
@@ -106,7 +106,7 @@
     "desc": "Nostalgic, closely based on IBM's 8x14 EGA/VGA charset",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/BigBlueTerminal/BigBlueTerm437NerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BigBlueTerm.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BigBlueTerminal.zip",
     "recommended": false
   },
   {
@@ -117,7 +117,7 @@
     "desc": "Dotted zero, compact lowercase characters",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/BitstreamVeraSansMono/BitstromWeraNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BitstromWera.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BitstreamVeraSansMono.zip",
     "recommended": false
   },
   {
@@ -128,7 +128,7 @@
     "desc": "It's global, it's versatile and it's distinctly IBM",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/IBMPlexMono/BlexMonoNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/BlexMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IBMPlexMono.zip",
     "recommended": false
   },
   {
@@ -139,7 +139,7 @@
     "desc": "A fun, new monospaced font that includes programming ligatures and is designed to enhance the modern look and feel of the Windows Terminal",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/CascadiaCode/CaskaydiaCoveNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CaskaydiaCove.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CascadiaCode.zip",
     "recommended": true
   },
   {
@@ -150,7 +150,7 @@
     "desc": "Like Cascadia Code but without any ligatures",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CaskaydiaMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/CascadiaMono.zip",
     "recommended": false
   },
   {
@@ -205,7 +205,7 @@
     "desc": "A coding font for Koreans. This is the variant with ligatures.",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/D2KodingLigature.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/D2Coding.zip",
     "recommended": false
   },
   {
@@ -227,7 +227,7 @@
     "desc": "Dotted zero, based on the Bitstream Vera Fonts with a wider range of character",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/DejaVuSansMono/DejaVuSansMNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DejaVuSansM.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DejaVuSansMono.zip",
     "recommended": true
   },
   {
@@ -249,7 +249,7 @@
     "desc": "Good for small screens or font sizes",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DroidSansM.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/DroidSansMono.zip",
     "recommended": false
   },
   {
@@ -271,7 +271,7 @@
     "desc": "\"Wibbly-wobbly handwriting-like fuzziness\", takes some inspiration from Inconsolata and Monaco",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/FantasqueSansMono/FantasqueSansMNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FantasqueSansM.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/FantasqueSansMono.zip",
     "recommended": false
   },
   {
@@ -315,7 +315,7 @@
     "desc": "Created specifically for the Go project, looks particularly clear for use with the Go language",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/Go-Mono/GoMonoNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/GoMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Go-Mono.zip",
     "recommended": true
   },
   {
@@ -326,7 +326,7 @@
     "desc": "Bitmap font, tall capitals and ascenders, small serifs",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/Gohu/11/GohuFont11NerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/GohuFont.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Gohu.zip",
     "recommended": false
   },
   {
@@ -359,7 +359,7 @@
     "desc": "Monospaced ligatures, makes composite glyphs (e.g. ->) more reabable, especially in Haskell",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hasklug.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hasklig.zip",
     "recommended": false
   },
   {
@@ -381,7 +381,7 @@
     "desc": "Symbols stand out from common text",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hurmit.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Hermit.zip",
     "recommended": false
   },
   {
@@ -392,7 +392,7 @@
     "desc": "A heavy modification of IBM's Plex font",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/iA-Writer/Mono/iMWritingMonoNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/iMWriting.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/iA-Writer.zip",
     "recommended": false
   },
   {
@@ -425,7 +425,7 @@
     "desc": "Inconsolata with added the Cyrillic alphabet",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/InconsolataLGC/InconsolataLGCNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Inconsolata LGC.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/InconsolataLGC.zip",
     "recommended": false
   },
   {
@@ -436,7 +436,7 @@
     "desc": "Expressive monospaced font family that’s built with clarity, legibility, and the needs of developers in mind",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IntoneMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/IntelOneMono.zip",
     "recommended": false
   },
   {
@@ -502,7 +502,7 @@
     "desc": "`0` and `O` very similar, very short tight descenders",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/LiberationMono/LiterationMonoNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/LiterationMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/LiberationMono.zip",
     "recommended": false
   },
   {
@@ -535,7 +535,7 @@
     "desc": "Slashed zeros, customized version of Apple's Menlo",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/Meslo/L-DZ/MesloLGLDZNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/MesloLG.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Meslo.zip",
     "recommended": true
   },
   {
@@ -546,7 +546,7 @@
     "desc": "Five matching fonts all having 'texture healing' to improve legibility",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monaspice.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Monaspace.zip",
     "recommended": false
   },
   {
@@ -590,7 +590,7 @@
     "desc": "Multiple styles and weights, many glyph sets (e.g. Kana glyphs)",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/MPlus/M_Plus_1_code/M+1CodeNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/M+.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/MPlus.zip",
     "recommended": false
   },
   {
@@ -656,7 +656,7 @@
     "desc": "inspired by casual script signpainting, 4 variants",
     "mono": true,
     "preview": null,
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/RecMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Recursive.zip",
     "recommended": false
   },
   {
@@ -678,7 +678,7 @@
     "desc": "Dotted zeros, distinguishable 1 and l, curved and straight character lines",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/ShareTechMono/ShureTechMonoNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ShureTechMono.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/ShareTechMono.zip",
     "recommended": false
   },
   {
@@ -689,7 +689,7 @@
     "desc": "Monospaced font family for user interface and coding environments",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/SourceCodePro/SauceCodeProNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/SauceCodePro.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/SourceCodePro.zip",
     "recommended": false
   },
   {
@@ -711,7 +711,7 @@
     "desc": "Just the Nerd Font Icons. I.e Symbol font only",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/NerdFontsSymbolsOnly/SymbolsNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Symbols.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/NerdFontsSymbolsOnly.zip",
     "recommended": false
   },
   {
@@ -722,7 +722,7 @@
     "desc": "Squarish characters that are slightly askew",
     "mono": true,
     "preview": "https://cdn.jsdelivr.net/gh/ryanoasis/nerd-fonts@v3.5.1/patched-fonts/Terminus/TerminessNerdFontMono-Regular.ttf",
-    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Terminess.zip",
+    "zip": "https://github.com/ryanoasis/nerd-fonts/releases/download/v3.5.1/Terminus.zip",
     "recommended": false
   },
   {
