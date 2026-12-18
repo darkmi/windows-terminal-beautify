@@ -20,7 +20,6 @@
 - [验证](#验证)
 - [故障排查](#故障排查)
 - [项目结构](#项目结构)
-- [来源](#来源)
 
 ---
 
@@ -216,7 +215,3 @@ windows-terminal-beautify/
     ├── amro-python.omp.json          # conda/Python 感知自定义提示符
     └── terminal-settings.snippet.json # Windows Terminal 字体/配色片段
 ```
-
-## 来源
-
-基于知乎文章《[美化你的命令行：使用 PowerShell 7 和 Oh My Posh 的终极指南](https://zhuanlan.zhihu.com/p/690118041)》。命令与主题属性已按当前 Oh My Posh 官方文档核对，并修正了过时之处。

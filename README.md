@@ -25,7 +25,6 @@ conda/Python-version prompt), and a verification script.
 - [Verification](#verification)
 - [Troubleshooting](#troubleshooting)
 - [Project Structure](#project-structure)
-- [Source](#source)
 
 ---
 
@@ -277,10 +276,3 @@ windows-terminal-beautify/
     ├── amro-python.omp.json          # conda/Python-aware custom prompt
     └── terminal-settings.snippet.json # Font/color-scheme snippet for Windows Terminal
 ```
-
-## Source
-
-Based on the Zhihu article
-["美化你的命令行：使用 PowerShell 7 和 Oh My Posh 的终极指南"](https://zhuanlan.zhihu.com/p/690118041).
-Commands and theme properties have been verified against current Oh My Posh
-documentation and corrected where outdated.
