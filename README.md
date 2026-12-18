@@ -2,11 +2,16 @@
 
 [中文](./README.zh-CN.md) | English
 
-An end-to-end, idempotent toolkit that turns the default Windows console into a
-modern, informative prompt: **PowerShell 7 + Windows Terminal + Oh My Posh +
-a Nerd Font**. It ships PowerShell scripts for detection, installation and
-configuration, an interactive font gallery, ready-to-use themes (including a
-conda/Python-version prompt), and a verification script.
+**This is a Skill for AI agents (WorkBuddy), not a toolkit you drive command by
+command.** The agent reads `SKILL.md` (trigger description + workflow decision
+tree), then calls the bundled PowerShell scripts, opens the galleries and
+verifies the result in response to your natural-language requests.
+
+Under the hood it is an end-to-end, idempotent workflow that turns the default
+Windows console into a modern, informative prompt: **PowerShell 7 + Windows
+Terminal + Oh My Posh + a Nerd Font**. It ships PowerShell scripts for detection,
+installation and configuration, an interactive font gallery, ready-to-use themes
+(including a conda/Python-version prompt), and a verification script.
 
 > Windows only. All automation is PowerShell (`*.ps1`); run it in PowerShell 7
 > (`pwsh`). Nothing here is translated to Bash.
@@ -18,6 +23,7 @@ conda/Python-version prompt), and a verification script.
 - [Features](#features)
 - [Requirements](#requirements)
 - [Installation](#installation)
+- [Using with an Agent](#using-with-an-agent)
 - [Quick Start](#quick-start)
 - [Font Gallery](#font-gallery)
 - [Themes](#themes)
@@ -66,9 +72,29 @@ git clone git@github.com:darkmi/windows-terminal-beautify.git `
 Or place the repository contents under any directory and run the scripts from
 there. No build step is required.
 
+## Using with an Agent
+
+Once installed, just describe what you want in the WorkBuddy conversation. The
+agent loads `SKILL.md`, picks a workflow from its decision tree, runs the
+`scripts/*.ps1` scripts, and reports what changed.
+
+Example requests:
+
+- "美化终端 / Beautify my terminal" → full setup workflow
+- "字体画廊 / show me the font gallery" → opens `assets/font-gallery.html`
+- "切换主题 / 配置 oh-my-posh" → theme operations
+- "背景画廊 / 切换壁纸目录" → opens `assets/background-gallery.html`
+- "终端图标乱码 / fix broken prompt icons" → troubleshooting workflow
+
+The **copy-command** buttons in the galleries produce agent prompts (for example
+`@skill:windows-terminal-beautify ...`), not shell commands. Paste them into the
+conversation and the agent executes and verifies the step. The scripts can also
+be run manually — see [Quick Start](#quick-start).
+
 ## Quick Start
 
-Run these in order from the skill directory. Re-check after each install step.
+To run the scripts manually, execute these in order from the skill directory.
+Re-check after each install step.
 
 **1. Detect current state (read-only):**
 
