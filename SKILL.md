@@ -65,8 +65,12 @@ Fonts come from the official Nerd Fonts download page
 1. Open the gallery: call `present_files` with
    `assets/font-gallery.html`. It shows all 72 fonts with live previews loaded
    from the official release via jsDelivr CDN, plus search, filters (recommended /
-   monospace / previewable) and a download link per font. Each card click reveals
-   a ready-to-run install command.
+   monospace / previewable) and a per-font 复制下载指令 ✓ action. The copy action
+   produces a natural-language instruction
+   (`@skill:windows-terminal-beautify 请把终端字体切换为 <name> 并验证生效`) for
+   the user to paste into the WorkBuddy chat, with a toast confirmation — the
+   agent then runs the install automatically. There is no large-preview modal
+   or bottom action bar.
 2. Ask the user which font they want. Accept the displayed name, the friendly
    name, or the slug. If unsure, recommend `MesloLG`, `JetBrainsMono`,
    `CaskaydiaCove`, `FiraCode` or `Hack` (flagged as recommended in the gallery).
@@ -277,8 +281,10 @@ Read `references/setup_guide.md` → "故障排查" table. Common fixes:
 
 ### assets/
 - `font-gallery.html` — interactive, self-contained font gallery with live
-  previews, search/filters and per-font install commands. Present it to the user
-  for font selection; open via `present_files`.
+  previews, search/filters and per-font 复制下载指令 ✓ actions (no large-preview
+  modal). The copied payload is a natural-language `@skill:...` instruction for
+  pasting into the WorkBuddy chat (toast feedback), matching theme-gallery
+  behavior. Present it to the user for font selection; open via `present_files`.
 - `theme-gallery.html` — self-contained catalog of all 125 built-in Oh My Posh
   themes with search/filters (recommended / no-Nerd-Font) and the official
   pre-rendered preview SVG embedded for every theme (offline-capable, ~625 KB).
